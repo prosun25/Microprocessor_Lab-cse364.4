@@ -10,11 +10,6 @@
 .stack 100h 
 .data 
 
-enter db 13, 10, "Enter three number: $"
-print db 13, 10, "Smallest Number: $"
-
-
-
 .code   
    
    
