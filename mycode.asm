@@ -1,10 +1,5 @@
 
 
-;Factorial(multi-digit)
-;7!
-;output factorial=5040
-
-
 .model small 
 .stack 100h 
 .data 
